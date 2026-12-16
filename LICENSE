@@ -24,5 +24,4 @@ SOFTWARE.
 This licence covers the code in code/, reddit/collage.py and the page scripts.
 The text of the page, paper and blog post, the figures and the derived data
 files in data/ are released under CC BY 4.0. They are derived from the Nobel
-Prize API (Nobel Prize Outreach; see its terms of use on nobelprize.org for
-the laureate fields), Wikidata (CC0) and Natural Earth (public domain).
+Prize API (Nobel Prize Outreach; CC0 for the API data subject to the service terms at https://www.nobelprize.org/about/terms-of-use-for-api-nobelprize-org-and-data-nobelprize-org/), Wikidata (CC0) and Natural Earth (public domain).

@@ -68,7 +68,7 @@ node code/12_qa.js              # screenshots (serve the folder on port 8823 fir
 
 ## Sources and licences
 
-- Nobel Prize API v2.1 (https://api.nobelprize.org/), Nobel Prize Outreach. The downloaded JSON carries no licence statement; check the API terms of use on nobelprize.org before reusing `data/laureates.csv` beyond this project.
+- Nobel Prize API v2.1 (https://api.nobelprize.org/), Nobel Prize Outreach. The API data are offered under CC0, subject to the service terms at https://www.nobelprize.org/about/terms-of-use-for-api-nobelprize-org-and-data-nobelprize-org/
 - Wikidata, via QLever (https://qlever.cs.uni-freiburg.de/wikidata). CC0.
 - Wikipedia, List of Nobel laureates by university affiliation (revision {inst['wiki_revid']}), used only to cross-check institution counts. CC BY-SA 4.0; no text or table is redistributed.
 - Natural Earth countries and populated places (public domain).
@@ -115,8 +115,7 @@ SOFTWARE.
 This licence covers the code in code/, reddit/collage.py and the page scripts.
 The text of the page, paper and blog post, the figures and the derived data
 files in data/ are released under CC BY 4.0. They are derived from the Nobel
-Prize API (Nobel Prize Outreach; see its terms of use on nobelprize.org for
-the laureate fields), Wikidata (CC0) and Natural Earth (public domain).
+Prize API (Nobel Prize Outreach; CC0 for the API data subject to the service terms at https://www.nobelprize.org/about/terms-of-use-for-api-nobelprize-org-and-data-nobelprize-org/), Wikidata (CC0) and Natural Earth (public domain).
 """
 open(os.path.join(ROOT, "LICENSE"), "w", encoding="utf-8").write(lic)
 

@@ -62,7 +62,7 @@ node code/12_qa.js              # screenshots (serve the folder on port 8823 fir
 
 ## Sources and licences
 
-- Nobel Prize API v2.1 (https://api.nobelprize.org/), Nobel Prize Outreach. The downloaded JSON carries no licence statement; check the API terms of use on nobelprize.org before reusing `data/laureates.csv` beyond this project.
+- Nobel Prize API v2.1 (https://api.nobelprize.org/), Nobel Prize Outreach. The API data are offered under CC0, subject to the service terms at https://www.nobelprize.org/about/terms-of-use-for-api-nobelprize-org-and-data-nobelprize-org/
 - Wikidata, via QLever (https://qlever.cs.uni-freiburg.de/wikidata). CC0.
 - Wikipedia, List of Nobel laureates by university affiliation (revision 1381233532), used only to cross-check institution counts. CC BY-SA 4.0; no text or table is redistributed.
 - Natural Earth countries and populated places (public domain).
